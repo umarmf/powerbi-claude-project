@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSectionc0b58420bb7bb54fa32e",
+  "displayName": "Customer Detail",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "4e2fae36274928ed5b62",
+      "target": "3ea79309dd3f8b549fef",
+      "type": "DataFilter"
+    },
+    {
+      "source": "4e2fae36274928ed5b62",
+      "target": "defb24cba48e10208de8",
+      "type": "DataFilter"
+    },
+    {
+      "source": "14a6a0dfef97e46f8e60",
+      "target": "3ea79309dd3f8b549fef",
+      "type": "NoFilter"
+    },
+    {
+      "source": "14a6a0dfef97e46f8e60",
+      "target": "defb24cba48e10208de8",
+      "type": "NoFilter"
+    },
+    {
+      "source": "14a6a0dfef97e46f8e60",
+      "target": "4e2fae36274928ed5b62",
+      "type": "NoFilter"
+    }
+  ]
+}

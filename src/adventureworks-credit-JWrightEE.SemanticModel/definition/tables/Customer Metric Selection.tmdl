@@ -1,0 +1,48 @@
+table 'Customer Metric Selection'
+	lineageTag: a6283b3e-56bd-4122-b968-2bf827098695
+
+	column 'Customer Metric Selection'
+		lineageTag: 5c3f6059-8e3d-4654-89c4-6f3936935a24
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Customer Metric Selection Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Customer Metric Selection Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Metric Selection Fields'
+		isHidden
+		lineageTag: 4acea867-e6bd-44b6-a76d-6ec400b8a7dc
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Customer Metric Selection Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Metric Selection Order'
+		isHidden
+		formatString: 0
+		lineageTag: a92c3ff4-45c8-4fab-87d4-dcce2d7f45eb
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Customer Metric Selection' = calculated
+		mode: import
+		source =
+				{
+				    ("Total Customers", NAMEOF('Measure Table'[Total Customers]), 0),
+				    ("Revenue per Customer", NAMEOF('Measure Table'[Avg Revenue per Customer]), 1)
+				}
+
+	annotation PBI_Id = b88491cde21d4066824e6ca5e3f88a67
+

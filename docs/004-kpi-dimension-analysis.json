@@ -1,0 +1,1122 @@
+[
+  {
+    "No": 1,
+    "Measure": "Gross Revenue",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 2,
+    "Measure": "Net Revenue",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 3,
+    "Measure": "Total Orders",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 4,
+    "Measure": "Gross AOV",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 5,
+    "Measure": "Net AOV",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 6,
+    "Measure": "New Customers",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 7,
+    "Measure": "Repeat Customers",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 8,
+    "Measure": "Customer Lifetime Value (LTV)",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 9,
+    "Measure": "Coupon redemption rate",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 10,
+    "Measure": "Revenue with coupons",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 11,
+    "Measure": "AOV with coupons",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 12,
+    "Measure": "Revenue without coupons",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 13,
+    "Measure": "AOV without coupons",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 14,
+    "Measure": "Discount cost",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 15,
+    "Measure": "Ads_Clicks",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 16,
+    "Measure": "Ad Impressions",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 17,
+    "Measure": "Marketing Cost",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 18,
+    "Measure": "CIR(Cost income Ratio)",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 19,
+    "Measure": "CPO(Cost per Order)",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 20,
+    "Measure": "CTR(Click Through Ratio)",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 21,
+    "Measure": "CPM(Cost per thousand impressions)",
+    "Dimensions": {
+      "Date": true,
+      "Application": true,
+      "Channel": true,
+      "Platform": true,
+      "Country": true,
+      "Brand": true,
+      "Category": true,
+      "SubCategory": true
+    }
+  },
+  {
+    "No": 22,
+    "Measure": "CPC(Cost per Click)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 23,
+    "Measure": "ROAS",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 24,
+    "Measure": "CPI",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 25,
+    "Measure": "App Install",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 26,
+    "Measure": "Website Visit",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 27,
+    "Measure": "Registration",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 28,
+    "Measure": "Account Created",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 29,
+    "Measure": "Product Viewed",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 30,
+    "Measure": "Add to Cart",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 31,
+    "Measure": "Checkout Started",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 32,
+    "Measure": "Purchase Completed",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 33,
+    "Measure": "Funnel Conversion Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 34,
+    "Measure": "Funnel Drop-Off Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 35,
+    "Measure": "Time Between Funnel Steps",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 36,
+    "Measure": "Funnel Completion Time",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 37,
+    "Measure": "Install → First Purchase Conversion %",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 38,
+    "Measure": "visit → First Purchase Conversion %",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 39,
+    "Measure": "Churn",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 40,
+    "Measure": "Users who Viewed product but didn’t purchase",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 41,
+    "Measure": "Users who Added to cart but dropped",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 42,
+    "Measure": "Repeat Purchase Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 43,
+    "Measure": "Retention Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 44,
+    "Measure": "Retention Rate  (D30 / D60 / D90)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 45,
+    "Measure": "Churn Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 46,
+    "Measure": "Reactivation Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 47,
+    "Measure": "Purchase Frequency",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 48,
+    "Measure": "Net Revenue (Product / Category)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 49,
+    "Measure": "Units Sold",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 50,
+    "Measure": "Average Selling Price (ASP)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 51,
+    "Measure": "Product & Category Contribution %",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 52,
+    "Measure": "Category Contribution %",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 53,
+    "Measure": "Refund / Return Rate (Product-Level)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 54,
+    "Measure": "New Customer Contribution",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 55,
+    "Measure": "Repeat Purchase Contribution",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 56,
+    "Measure": "Valid Orders",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 57,
+    "Measure": "Influencer Cost",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 58,
+    "Measure": "Net Revenue per Influencer",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 59,
+    "Measure": "Refund Rate (Influencer)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 60,
+    "Measure": "Cost per Order (CPO)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 61,
+    "Measure": "Influencer ROI",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 62,
+    "Measure": "Ad Spend",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 63,
+    "Measure": "Attributed Revenue (Paid Media)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 64,
+    "Measure": "ROAS",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 65,
+    "Measure": "CAC (New Customers)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 66,
+    "Measure": "CRR (Existing Customers)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 67,
+    "Measure": "Refund Rate",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 68,
+    "Measure": "Campaign Profitability",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 69,
+    "Measure": "App vs Web Split",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 70,
+    "Measure": "Installs",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 71,
+    "Measure": "Cost per Install (CPI)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 72,
+    "Measure": "D0 / D7 / D30 Revenue",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 73,
+    "Measure": "Revenue per Install (RPI)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 74,
+    "Measure": "Time to First Purchase",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 75,
+    "Measure": "LTV (iOS)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 76,
+    "Measure": "LTV (Android)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 77,
+    "Measure": "LTV (Web)",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 78,
+    "Measure": "SKAN vs Non-SKAN Revenue",
+    "Dimensions": {
+      "Date": false,
+      "Application": false,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 79,
+    "Measure": "Offline Attributed Orders",
+    "Dimensions": {
+      "Date": false,
+      "Application": true,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  },
+  {
+    "No": 80,
+    "Measure": "Offline Attributed Revenue",
+    "Dimensions": {
+      "Date": false,
+      "Application": true,
+      "Channel": false,
+      "Platform": false,
+      "Country": false,
+      "Brand": false,
+      "Category": false,
+      "SubCategory": false
+    }
+  }
+]

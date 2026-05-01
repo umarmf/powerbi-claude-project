@@ -1,0 +1,902 @@
+[
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Gross Revenue",
+    "Description": "Sum of Magento order value Includes Cancelled, refunded, partially refunded amounts \n",
+    "Formula": "sum(grant_total_value)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Net Revenue",
+    "Description": "Sum of Magento order value Excludes Cancelled, refunded, partially refunded amounts \n",
+    "Formula": "sum(grant_total_value),filter order_status in (Cancelled, refunded, partially refunded)\n",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Total Orders",
+    "Description": "Count of unique Magento Order ID’s",
+    "Formula": "DistinctCount(Order_ID)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Gross AOV",
+    "Description": "Gross Sales divided by total Orders.",
+    "Formula": "Gross Revenue ÷ Total Orders",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Net AOV",
+    "Description": "Net Sales divided by Total Orders.",
+    "Formula": "Net Revenue ÷ Total Orders",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "New Customers",
+    "Description": "Customers who registered and placed a Order for the first time in the specified time frame.",
+    "Formula": "CALCULATE (DISTINCTCOUNT ( 'Orders Table'[User Key] ), 'Orders Table'[New User] = 1)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Repeat Customers",
+    "Description": "Users with ≥1 completed orders historically",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Customer Lifetime Value (LTV)",
+    "Description": "Total net revenue per user ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Coupon redemption rate",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Revenue with coupons",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "AOV with coupons",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Revenue without coupons",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "AOV without coupons",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Discount cost",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Ads_Clicks",
+    "Description": "The total number of clicks made by customers on marketing ads.",
+    "Formula": "var a = SUM('Marketing Ads Campaign'[clicks])\nreturn if(a = 0, BLANK(), a)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Ad Impressions",
+    "Description": "The total number of marketing ads viewed by the customers.",
+    "Formula": "var a = SUM('Marketing Ads Campaign'[impressions])\nreturn if(a = 0, BLANK(), a)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "Marketing Cost",
+    "Description": "Total Marketing Cost incurred from branding, acquisition, retargeting, and other marketing campaigns.",
+    "Formula": "CALCULATE(SUM('Marketing Ads Campaign'[spend]))",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "CIR(Cost income Ratio)",
+    "Description": "Total Digital Marketing Cost divided by the total Gross Sales.",
+    "Formula": "DIVIDE([Marketing Cost Currency],[Gross Sales Currency],\"\")",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "CPO(Cost per Order)",
+    "Description": "Total Digital Marketing Cost divided by the total Gross Orders.",
+    "Formula": "DIVIDE([Marketing Cost Currency],[Net Orders],\"\")",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "CTR(Click Through Ratio)",
+    "Description": "Ad Clicks per Ad Impressions.",
+    "Formula": "DIVIDE( [Ad Clicks], [Ad Impressions], \"\")",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "CPM(Cost per thousand impressions)",
+    "Description": "Digital Marketing Cost per thousand impressions.",
+    "Formula": "DIVIDE([Marketing Cost],[Ad Impressions])*1000",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "CPC(Cost per Click)",
+    "Description": "Digital Marketing Cost per Clicks.",
+    "Formula": "CALCULATE(DIVIDE([Marketing Cost],[Ad Clicks],\"\"))",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "ROAS",
+    "Description": "Total Gross Sales divided by the total Marketing Cost.",
+    "Formula": "var Gross_Sales = [Revenue from Ads Currency]\nvar Marketing_Cost = [Marketing Cost Currency]\nreturn DIVIDE(Gross_Sales,Marketing_Cost,0)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Executive Business Performance Dashboard ",
+    "KPI / Measure": "CPI",
+    "Description": "Cost per Install",
+    "Formula": "DIVIDE ( [Marketing Cost], [Installs], 0 )",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "App Install",
+    "Description": "Number of app installs as per Adjust.",
+    "Formula": "VAR a =\n SUM ( 'Adjust Overview Table'[installs] )\nRETURN\n IF ( a = 0, BLANK (), a )",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Website Visit",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Registration",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Account Created",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Product Viewed",
+    "Description": "Total Product Viwes  event count as per Adjust.",
+    "Formula": "VAR a =\n SUM ( 'Adjust Overview Table'[product_viewed] )\nRETURN\n IF ( a = 0, BLANK (), a )",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Add to Cart",
+    "Description": "Total add to cart event count as per Adjust.",
+    "Formula": "VAR a =\n SUM ( 'Adjust Overview Table'[add_to_cart] )\nRETURN\n IF ( a = 0, BLANK (), a )",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Checkout Started",
+    "Description": "Totalcheckout started event count as per Adjust.",
+    "Formula": "VAR a =\n SUM ( 'Adjust Overview Table'[checkout_started] )\nRETURN\n IF ( a = 0, BLANK (), a )",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Purchase Completed",
+    "Description": "Total Orders placed as per Adjust.",
+    "Formula": "VAR a =\n SUM ( 'Adjust Overview Table'[purchase] )\nRETURN\n IF ( a = 0, BLANK (), a )",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Funnel Conversion Rate",
+    "Description": " % of users who progress from one funnel stage to the next ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Funnel Drop-Off Rate",
+    "Description": "% of users who exit at a given stage",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Time Between Funnel Steps",
+    "Description": " Average time taken to move from one stage to the next",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Funnel Completion Time",
+    "Description": "Avg time from first touch (install/visit) to purchase",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Install → First Purchase Conversion % ",
+    "Description": "% of app installs that result in at least one completed purchase within a defined time window (D7 / D30)",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "visit → First Purchase Conversion % ",
+    "Description": "% of website visitors that result in at least one completed purchase within a defined time window (D7 / D30)",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Churn ",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Users who Viewed product but didn’t purchase",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Users who Added to cart but dropped",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Repeat Purchase Rate",
+    "Description": "% of customers with ≥1 completed orders ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Retention Rate",
+    "Description": "% of users making a repeat purchase within X days ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Retention Rate  (D30 / D60 / D90)",
+    "Description": "% of users who place another order within X days",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Churn Rate",
+    "Description": "Users with no purchase in the last X days (customizable)",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Reactivation Rate",
+    "Description": "% of churned users who returned and purchased again",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Customer Behavior, Retention, Churn & Funnel Dashboard",
+    "KPI / Measure": "Purchase Frequency",
+    "Description": " Avg number of orders per user",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Net Revenue (Product / Category)",
+    "Description": "Sum of net Magento order revenue per product or category ● Excludes Cancelled and refunded revenue",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Units Sold",
+    "Description": " Total quantity sold per product/category",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Average Selling Price (ASP)",
+    "Description": "Net Revenue ÷ Units Sold",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Product & Category Contribution %",
+    "Description": "Product net revenue ÷ total net revenue",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Category Contribution %",
+    "Description": " Category net revenue ÷ total net revenue",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Refund / Return Rate (Product-Level)",
+    "Description": " Refunded units or revenue ÷ sold units or revenue",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "New Customer Contribution",
+    "Description": "% of orders for a product/category placed by first-time buyers",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Product & Category Performance Dashboard ",
+    "KPI / Measure": "Repeat Purchase Contribution",
+    "Description": "% of orders for a product/category placed by repeat customers",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": " Influencer & Coupon Code ROI",
+    "KPI / Measure": "Valid Orders",
+    "Description": "Orders with influencer code ○ Order completed ○ Not refunded or cancelled",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": " Influencer & Coupon Code ROI",
+    "KPI / Measure": "Influencer Cost",
+    "Description": "Influencer Cost",
+    "Formula": "sum(influencer_cost)",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": " Influencer & Coupon Code ROI",
+    "KPI / Measure": "Net Revenue per Influencer",
+    "Description": "Sum of valid order revenue",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": " Influencer & Coupon Code ROI",
+    "KPI / Measure": "Refund Rate (Influencer)",
+    "Description": NaN,
+    "Formula": "Refunded influencer revenue ÷ Gross influencer revenue",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": " Influencer & Coupon Code ROI",
+    "KPI / Measure": "Cost per Order (CPO)",
+    "Description": NaN,
+    "Formula": "Influencer payout ÷ Valid orders",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": " Influencer & Coupon Code ROI",
+    "KPI / Measure": "Influencer ROI",
+    "Description": NaN,
+    "Formula": "Net Revenue ÷ Influencer Cost",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Ad Spend",
+    "Description": "● Source: Platform API’s (via Pixel & SDK;s) \n● Platforms: Meta, Snap, Google, TikTok, Apple Search Ads",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Attributed Revenue (Paid Media)",
+    "Description": "● Definition: Net revenue attributed via defined attribution rules\n● Source: Adjust، Platform API’s (via Pixel & SDK;s) & GA4",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "ROAS",
+    "Description": NaN,
+    "Formula": "●Attributed Revenue ÷ Ad Spend",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "CAC (New Customers)",
+    "Description": NaN,
+    "Formula": "Ad Spend (for New customers) ÷ New Customers acquired",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "CRR (Existing Customers)",
+    "Description": NaN,
+    "Formula": "Ad Spend (for Existing customers) ÷ No. of Existing Customers Orders",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Refund Rate",
+    "Description": NaN,
+    "Formula": "Refunded Revenue ÷ Gross Revenue",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Campaign Profitability",
+    "Description": NaN,
+    "Formula": "Net Revenue – Ad Spend",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "App vs Web Split",
+    "Description": NaN,
+    "Formula": "Revenue and ROAS split by destination",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Installs",
+    "Description": "Already above ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Cost per Install (CPI)",
+    "Description": "Already above ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "D0 / D7 / D30 Revenue",
+    "Description": "Already above ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Revenue per Install (RPI)",
+    "Description": NaN,
+    "Formula": "D30 Revenue ÷ Installs",
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Time to First Purchase",
+    "Description": "Days between install date and first completed order",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "LTV (iOS)",
+    "Description": "Cumulative net revenue per user over defined window",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "LTV (Android)",
+    "Description": "Cumulative net revenue per user over defined window",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "LTV (Web)",
+    "Description": "Cumulative net revenue per user over defined window",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "SKAN vs Non-SKAN Revenue",
+    "Description": "Revenue from SKAN-attributed installs vs deterministic installs",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Offline Attributed Orders",
+    "Description": "Count of offline store orders attributed to online paid media ",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": "Paid Media Performance & ROI Dashboard",
+    "KPI / Measure": "Offline Attributed Revenue",
+    "Description": " Net offline revenue attributed to paid media",
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": NaN,
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  },
+  {
+    "Dashboard Name": NaN,
+    "KPI / Measure": "● Definition: Revenue from SKAN-attributed installs vs deterministic installs",
+    "Description": NaN,
+    "Formula": NaN,
+    "Measure Category": NaN,
+    "Data Source": NaN,
+    "Group": NaN
+  }
+]

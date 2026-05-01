@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d d:/Datae/**)",
+      "Bash(scoop install:*)",
+      "Bash(winget install:*)",
+      "Bash(powershell.exe -Command \"winget install --id=AbsoluteMicrosoftRelease.PopplerUtils -e --accept-source-agreements --accept-package-agreements\")",
+      "Bash(mkdir -p ~/bin)",
+      "Read(//c/Users/Umar Fauzi/bin/**)",
+      "Bash(curl -L -o poppler.zip https://github.com/oschwartz10612/poppler-windows/releases/download/v23.01.0-0/Release-23.01.0-0.zip)",
+      "Bash(unzip -o poppler.zip)",
+      "Bash(rm poppler.zip)",
+      "Bash(BOOKMARKS_DIR=\"D:/Datae/armada-bi/src/armada-customer-dashboard.Report/definition/bookmarks\")",
+      "Bash(__NEW_LINE_6c674c6abbf18e23__ echo:*)",
+      "Read(//d/Datae/armada-bi/$BOOKMARKS_DIR/**)"
+    ],
+    "additionalDirectories": [
+      "d:\\Datae\\armada-bi\\media",
+      "D:\\Datae\\armada-bi\\docs"
+    ]
+  }
+}

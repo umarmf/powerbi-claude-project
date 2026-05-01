@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "adventureworks-credit-JWrightEE"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9cccdb51-4c90-4436-a9c7-54a68b6038e8"
+  }
+}

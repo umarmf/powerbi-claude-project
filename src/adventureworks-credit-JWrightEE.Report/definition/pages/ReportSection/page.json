@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSection",
+  "displayName": "Exec Dashboard",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "f915fdaec0347b050d00",
+      "target": "c2eafc7e2a0ee3965a63",
+      "type": "DataFilter"
+    },
+    {
+      "source": "f915fdaec0347b050d00",
+      "target": "a26f46fbe2585105a4f6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "f915fdaec0347b050d00",
+      "target": "67a75e6b4d66e1f43330",
+      "type": "NoFilter"
+    },
+    {
+      "source": "f915fdaec0347b050d00",
+      "target": "f6970ba3a103c1bfb4ed",
+      "type": "NoFilter"
+    },
+    {
+      "source": "3d650c92f8778f5c568a",
+      "target": "d65378b8173b2f8fabd0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "3d650c92f8778f5c568a",
+      "target": "c45a485c5fb8220e4f0b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "3d650c92f8778f5c568a",
+      "target": "c2eafc7e2a0ee3965a63",
+      "type": "NoFilter"
+    }
+  ]
+}
